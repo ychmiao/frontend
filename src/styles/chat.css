@@ -1,0 +1,23 @@
+.human-request{min-height:28px;padding:0 9px;border:1px solid #e3e9ec;border-radius:6px;background:#fff;color:#698177;font-size:9px;white-space:nowrap;transition:.15s}
+.human-request:hover{border-color:#c6dcd5;background:#f4faf8;color:#3a786c}
+.human-request:disabled{opacity:.5;cursor:not-allowed}
+.welcome-state{padding:2px 0 6px}
+.scenario-chip:disabled{opacity:.55;transform:none;box-shadow:none}
+.conversation-panel>.state-panel{flex:1}
+.state-extra{max-width:420px}
+.table-toolbar-actions{display:flex;align-items:center;gap:8px}
+.conversation-demo-actions{display:flex;gap:7px}
+.duplicate-demo{display:inline-flex;margin:7px 0 0 8px;font-size:8px}
+.duplicate-result{display:block;margin-top:5px;color:#548779;font-size:8px}
+.queue-kind{padding:3px 6px;border-radius:4px;background:#f4eef8;color:#82669c;font-size:8px;white-space:nowrap}
+.run-shortcuts{display:grid;grid-template-columns:190px repeat(3,minmax(0,1fr));gap:9px;align-items:stretch;margin-top:14px}
+.run-shortcuts>div{display:flex;flex-direction:column;justify-content:center;gap:5px;padding:9px 4px}
+.run-shortcuts>div>strong{font-size:11px;color:#455970}
+.run-shortcut-link{display:flex;align-items:center;gap:8px;min-width:0;padding:10px 11px;border:1px solid #e6ebef;border-radius:8px;background:#fff}
+.run-shortcut-link>span{flex:1;min-width:0}
+.run-shortcut-link>span strong,.run-shortcut-link>span small{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.run-shortcut-link>span strong{font-size:9px;color:#526478}
+.run-shortcut-link>span small{margin-top:5px;font-size:8px;color:#9aa5b1}
+.run-shortcut-link>b{color:#7b9d95;font-size:14px}
+.run-shortcut-link:hover{border-color:#b9d6ce;background:#fbfefd}
+@media(max-width:620px){.human-request{padding:0 7px;font-size:8px}.chat-header{gap:7px}.chat-header>div:nth-child(2){min-width:0;flex:1}.chat-header strong{max-width:155px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.chat-more{margin-left:0}.welcome-art{margin-bottom:8px}.welcome-state{margin-top:5px}.suggestion-heading{margin-top:15px}.scenario-chip{min-height:48px}.scenario-chip i{top:16px}.run-shortcuts{grid-template-columns:1fr}.run-shortcuts>div{padding:4px}.run-shortcut-link{min-height:52px}}
